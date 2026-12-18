@@ -1,0 +1,181 @@
+export const mockCompanies = [
+  {
+    id: 'comp-google',
+    name: 'Google',
+    logo: 'https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=128&h=128&fit=crop&crop=faces&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&auto=format&fit=crop&q=80',
+    industry: 'Technology & Cloud',
+    size: '100,000+ employees',
+    founded: '1998',
+    location: 'Mountain View, CA / Hybrid Global',
+    website: 'https://careers.google.com',
+    rating: 4.8,
+    reviewsCount: 14200,
+    openPositions: 42,
+    description: 'Google is a global technology leader focused on improving the ways people connect with information. We build products and provide services across search, cloud, AI, and advertising.',
+    benefits: [
+      'Top-tier Comprehensive Healthcare',
+      '20% Innovation Time Program',
+      'Hybrid & Remote Flexibility',
+      'Generous 401(k) Matching',
+      'Free Gourmet Meals & Micro-kitchens',
+      'Tuition Reimbursement ($12,000/yr)'
+    ],
+    techStack: ['React', 'TypeScript', 'Go', 'Python', 'Kubernetes', 'GCP', 'TensorFlow']
+  },
+  {
+    id: 'comp-microsoft',
+    name: 'Microsoft',
+    logo: 'https://images.unsplash.com/photo-1583321500900-82807e458f3c?w=128&h=128&fit=crop&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1200&auto=format&fit=crop&q=80',
+    industry: 'Enterprise Software & AI',
+    size: '220,000+ employees',
+    founded: '1975',
+    location: 'Redmond, WA / Remote',
+    website: 'https://careers.microsoft.com',
+    rating: 4.7,
+    reviewsCount: 18900,
+    openPositions: 38,
+    description: 'Microsoft enables digital transformation for the era of an intelligent cloud and an intelligent edge. Its mission is to empower every person and every organization on the planet to achieve more.',
+    benefits: [
+      'Comprehensive Medical, Dental & Vision',
+      'Annual Learning & Wellness Stipends',
+      'Flexible Work Arrangements',
+      'Stock Purchase Program with 15% Discount',
+      'Paternal Leave (up to 20 weeks)'
+    ],
+    techStack: ['TypeScript', 'C#', '.NET Core', 'Azure', 'React', 'OpenAI Models']
+  },
+  {
+    id: 'comp-amazon',
+    name: 'Amazon',
+    logo: 'https://images.unsplash.com/photo-1523474253243-231a4e12e347?w=128&h=128&fit=crop&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&auto=format&fit=crop&q=80',
+    industry: 'E-Commerce & AWS Cloud',
+    size: '1,500,000+ employees',
+    founded: '1994',
+    location: 'Seattle, WA / Multi-hub',
+    website: 'https://amazon.jobs',
+    rating: 4.5,
+    reviewsCount: 29500,
+    openPositions: 56,
+    description: 'Amazon is guided by four principles: customer obsession rather than competitor focus, passion for invention, commitment to operational excellence, and long-term thinking.',
+    benefits: [
+      'Comprehensive Healthcare Day One',
+      'Restricted Stock Units (RSUs)',
+      'Career Choice Continuing Education',
+      'Global Relocation Assistance'
+    ],
+    techStack: ['Java', 'AWS', 'React', 'Python', 'DynamoDB', 'Microservices']
+  },
+  {
+    id: 'comp-spotify',
+    name: 'Spotify',
+    logo: 'https://images.unsplash.com/photo-1614680376593-902f749f7ffc?w=128&h=128&fit=crop&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1200&auto=format&fit=crop&q=80',
+    industry: 'Audio Streaming & Entertainment',
+    size: '9,000+ employees',
+    founded: '2006',
+    location: 'Stockholm / New York / Work From Anywhere',
+    website: 'https://www.lifeatspotify.com',
+    rating: 4.9,
+    reviewsCount: 3100,
+    openPositions: 19,
+    description: 'Spotify is the world’s most popular audio streaming subscription service with a community of over 600 million users. Our mission is to unlock the potential of human creativity.',
+    benefits: [
+      'Work From Anywhere Policy',
+      '6 Months Fully Paid Parental Leave',
+      'Free Spotify Premium for Life',
+      'Mental Health Support & Counseling'
+    ],
+    techStack: ['React', 'Next.js', 'Java', 'Python', 'GCP', 'Kafka', 'GraphQL']
+  },
+  {
+    id: 'comp-netflix',
+    name: 'Netflix',
+    logo: 'https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=128&h=128&fit=crop&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200&auto=format&fit=crop&q=80',
+    industry: 'Media & Streaming Entertainment',
+    size: '13,000+ employees',
+    founded: '1997',
+    location: 'Los Gatos, CA / Remote-First',
+    website: 'https://jobs.netflix.com',
+    rating: 4.8,
+    reviewsCount: 4200,
+    openPositions: 15,
+    description: 'At Netflix, we want to entertain the world. Whatever your taste, and no matter where you live, we give you access to best-in-class TV series, documentaries, feature films and games.',
+    benefits: [
+      'Top of Market Compensation (All Cash / Option Choice)',
+      'Open Vacation Policy',
+      'Comprehensive Family Planning Coverage',
+      'Top Tech Hardware Allocation'
+    ],
+    techStack: ['React', 'Node.js', 'Java', 'AWS', 'Spinnaker', 'GraphQL', 'Kafka']
+  },
+  {
+    id: 'comp-meta',
+    name: 'Meta',
+    logo: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=128&h=128&fit=crop&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&auto=format&fit=crop&q=80',
+    industry: 'Social Technologies & AI',
+    size: '67,000+ employees',
+    founded: '2004',
+    location: 'Menlo Park, CA / Hybrid',
+    website: 'https://metacareers.com',
+    rating: 4.6,
+    reviewsCount: 11200,
+    openPositions: 31,
+    description: 'Meta builds technologies that help people connect, find communities, and grow businesses. Moving from 2D screens toward immersive experiences like AR and VR.',
+    benefits: [
+      'Competitive Salary & Equity Package',
+      'Wellness Allowance ($3,000/yr)',
+      'Free Onsite Meals & Transportation',
+      'Fertility & Adoption Benefits'
+    ],
+    techStack: ['React', 'React Native', 'PyTorch', 'Rust', 'C++', 'Hack/PHP', 'GraphQL']
+  },
+  {
+    id: 'comp-adobe',
+    name: 'Adobe',
+    logo: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=128&h=128&fit=crop&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1542744094-3a31f272c490?w=1200&auto=format&fit=crop&q=80',
+    industry: 'Creative & Digital Experience Cloud',
+    size: '29,000+ employees',
+    founded: '1982',
+    location: 'San Jose, CA / Hybrid',
+    website: 'https://www.adobe.com/careers.html',
+    rating: 4.7,
+    reviewsCount: 6500,
+    openPositions: 24,
+    description: 'Adobe is the global leader in digital media and digital marketing solutions. Our creative, marketing and document solutions empower everyone from artists to businesses.',
+    benefits: [
+      'Company-wide Global Wellness Days off',
+      'Adobe Stock Purchase Plan (ESPP)',
+      'Educational Assistance Program',
+      'Free Creative Cloud & Firefly Subscriptions'
+    ],
+    techStack: ['React', 'TypeScript', 'WebAssembly', 'C++', 'Python', 'AWS']
+  },
+  {
+    id: 'comp-atlassian',
+    name: 'Atlassian',
+    logo: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=128&h=128&fit=crop&auto=format&q=80',
+    banner: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&auto=format&fit=crop&q=80',
+    industry: 'Collaboration & Productivity Software',
+    size: '11,000+ employees',
+    founded: '2002',
+    location: 'Team Anywhere (Global Remote)',
+    website: 'https://www.atlassian.com/company/careers',
+    rating: 4.8,
+    reviewsCount: 3800,
+    openPositions: 22,
+    description: 'Atlassian unleashes the potential of every team. Our tools like Jira, Confluence, Trello, and Bitbucket help teams organize, discuss, and complete shared work.',
+    benefits: [
+      'Team Anywhere Work Policy',
+      '5 Paid Days Volunteering Leave',
+      'Home Office Setup Stipend ($1,500)',
+      'Annual Performance Bonuses'
+    ],
+    techStack: ['React', 'TypeScript', 'Node.js', 'Kotlin', 'AWS', 'PostgreSQL']
+  }
+];

@@ -1,0 +1,183 @@
+export const mockCandidates = [
+  {
+    id: 'cand-1',
+    name: 'Roshni Sharma',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
+    role: 'Frontend Developer',
+    targetRole: 'Senior Frontend Engineer',
+    email: 'roshni.sharma@example.com',
+    phone: '+1 (555) 234-5678',
+    location: 'San Francisco, CA (Open to Remote)',
+    experienceYears: '3.5 years',
+    matchScore: 98,
+    status: 'Interview',
+    appliedJobId: 'job-1',
+    appliedJobTitle: 'Senior Frontend Engineer',
+    appliedCompany: 'Google',
+    appliedDate: '2026-08-29',
+    bio: 'Passionate frontend developer specializing in responsive React applications, UI component architecture, and modern state management. Experienced in building accessible, high-performance web products.',
+    skills: ['React', 'JavaScript', 'HTML5', 'CSS3 / Tailwind', 'SQL', 'Python', 'Git', 'REST APIs'],
+    recommendedSkills: ['TypeScript', 'System Design', 'Next.js', 'Docker', 'AWS'],
+    resumeScore: 88,
+    workExperience: [
+      {
+        title: 'Frontend Developer',
+        company: 'NovaTech Solutions',
+        duration: '2023 - Present (2 yrs)',
+        location: 'San Francisco, CA',
+        highlights: [
+          'Architected and delivered 12+ responsive customer-facing dashboard features using React & Tailwind CSS.',
+          'Reduced web bundle size by 38% through lazy loading, image optimization, and tree shaking.',
+          'Collaborated in an agile scrum team of 8 engineers, QA, and UX designers.'
+        ]
+      },
+      {
+        title: 'Junior Web Developer',
+        company: 'PixelCraft Agency',
+        duration: '2021 - 2023 (1.5 yrs)',
+        location: 'Remote',
+        highlights: [
+          'Built custom interactive web pages for 20+ enterprise clients.',
+          'Integrated RESTful APIs for payment processing and authentication.',
+          'Maintained 99.8% uptime and cross-browser visual fidelity.'
+        ]
+      }
+    ],
+    education: [
+      {
+        degree: 'B.S. in Computer Science',
+        institution: 'University of California, Berkeley',
+        year: '2018 - 2022',
+        gpa: '3.8/4.0'
+      }
+    ],
+    certifications: [
+      'Meta Frontend Developer Professional Certificate',
+      'AWS Certified Cloud Practitioner'
+    ],
+    strengths: [
+      'Exceptional React & UI component state management',
+      'Clean, maintainable Tailwind CSS & responsive layouts',
+      'Strong problem-solving and rapid prototyping skills'
+    ],
+    skillGaps: [
+      'TypeScript strict typing in large monorepos',
+      'Docker containerized deployment pipelines'
+    ]
+  },
+  {
+    id: 'cand-2',
+    name: 'Alex Chen',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
+    role: 'Full Stack Engineer',
+    targetRole: 'Full Stack React & Node Developer',
+    email: 'alex.chen@example.com',
+    phone: '+1 (555) 345-6789',
+    location: 'Seattle, WA',
+    experienceYears: '4.5 years',
+    matchScore: 94,
+    status: 'Shortlisted',
+    appliedJobId: 'job-2',
+    appliedJobTitle: 'Full Stack React & Node Developer',
+    appliedCompany: 'Spotify',
+    appliedDate: '2026-08-30',
+    bio: 'Full stack developer proficient in Node.js, React, and cloud infrastructure. Strong background in microservice architectures and high-throughput real-time APIs.',
+    skills: ['React', 'Node.js', 'TypeScript', 'GraphQL', 'PostgreSQL', 'Docker', 'AWS'],
+    recommendedSkills: ['Kubernetes', 'Golang'],
+    resumeScore: 92,
+    strengths: ['Deep backend & API design expertise', 'Full stack TypeScript proficiency'],
+    skillGaps: ['Figma to React micro-interaction design']
+  },
+  {
+    id: 'cand-3',
+    name: 'Priya Patel',
+    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80',
+    role: 'AI / ML Engineer',
+    targetRole: 'AI Product Engineer',
+    email: 'priya.patel@example.com',
+    phone: '+1 (555) 456-7890',
+    location: 'San Jose, CA',
+    experienceYears: '5 years',
+    matchScore: 96,
+    status: 'Screening',
+    appliedJobId: 'job-3',
+    appliedJobTitle: 'AI Product Engineer',
+    appliedCompany: 'Microsoft',
+    appliedDate: '2026-08-28',
+    bio: 'AI specialist focused on Large Language Model fine-tuning, RAG pipelines, and conversational interfaces. Experienced in deploying scalable PyTorch and LangChain models.',
+    skills: ['Python', 'PyTorch', 'LangChain', 'React', 'FastAPI', 'Azure AI', 'Vector DBs'],
+    recommendedSkills: ['Rust', 'ONNX Runtime'],
+    resumeScore: 95,
+    strengths: ['Deep generative AI & RAG system architecture', 'Strong Python microservice skills'],
+    skillGaps: ['Mobile responsive design']
+  },
+  {
+    id: 'cand-4',
+    name: 'Marcus Brody',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80',
+    role: 'Design Systems Architect',
+    targetRole: 'Design Systems Engineer',
+    email: 'marcus.brody@example.com',
+    phone: '+1 (555) 567-8901',
+    location: 'Austin, TX',
+    experienceYears: '6 years',
+    matchScore: 97,
+    status: 'Offer',
+    appliedJobId: 'job-6',
+    appliedJobTitle: 'Design Systems Engineer',
+    appliedCompany: 'Adobe',
+    appliedDate: '2026-08-20',
+    bio: 'UI engineer obsessed with design tokens, accessibility compliance (WCAG 2.1), and Storybook documentation for multi-product design systems.',
+    skills: ['React', 'TypeScript', 'Tailwind CSS', 'Storybook', 'Figma Tokens', 'WAI-ARIA'],
+    recommendedSkills: ['WebAssembly', 'WebGL'],
+    resumeScore: 94,
+    strengths: ['Exceptional design-to-code fidelity', 'Comprehensive Storybook documentation'],
+    skillGaps: ['Backend database tuning']
+  },
+  {
+    id: 'cand-5',
+    name: 'Elena Rostova',
+    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80',
+    role: 'Product Growth Engineer',
+    targetRole: 'Product Growth Frontend Engineer',
+    email: 'elena.rostova@example.com',
+    phone: '+1 (555) 678-9012',
+    location: 'Remote',
+    experienceYears: '3 years',
+    matchScore: 91,
+    status: 'Applied',
+    appliedJobId: 'job-7',
+    appliedJobTitle: 'Product Growth Frontend Engineer',
+    appliedCompany: 'Atlassian',
+    appliedDate: '2026-08-31',
+    bio: 'Growth-minded engineer who blends frontend development with analytics, conversion rate optimization, and rapid A/B experimentation.',
+    skills: ['React', 'JavaScript', 'A/B Testing', 'Google Analytics', 'Tailwind CSS', 'Mixpanel'],
+    recommendedSkills: ['Python', 'SQL for Analytics'],
+    resumeScore: 86,
+    strengths: ['High-velocity experimentation', 'User onboarding funnel optimization'],
+    skillGaps: ['Kubernetes deployment']
+  },
+  {
+    id: 'cand-6',
+    name: 'Devon Vance',
+    avatar: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80',
+    role: 'Frontend UI Specialist',
+    targetRole: 'Frontend UI/UX Developer',
+    email: 'devon.vance@example.com',
+    phone: '+1 (555) 789-0123',
+    location: 'New York, NY',
+    experienceYears: '5 years',
+    matchScore: 89,
+    status: 'Hired',
+    appliedJobId: 'job-4',
+    appliedJobTitle: 'Frontend UI/UX Developer',
+    appliedCompany: 'Netflix',
+    appliedDate: '2026-08-15',
+    bio: 'Creative technologist crafting cinematic 60fps micro-animations and immersive web user journeys using Framer Motion and Three.js.',
+    skills: ['React', 'Framer Motion', 'Three.js', 'CSS Grid', 'WebGL', 'JavaScript'],
+    recommendedSkills: ['Rust for WASM', 'Audio API'],
+    resumeScore: 91,
+    strengths: ['Fluid 120fps animations', 'Deep UI polish and user empathy'],
+    skillGaps: ['Relational SQL queries']
+  }
+];
